@@ -1,0 +1,24 @@
+{
+  "name": "chain-arbitrage-skill",
+  "version": "1.0.0",
+  "description": "🤖 链上量化监控与套利Agent Skill - 飞书IM交互版",
+  "main": "scripts/index.js",
+  "type": "module",
+  "scripts": {
+    "mock": "node scripts/mockSkill.js",
+    "meme": "node scripts/mockWithMemecoin.js",
+    "hybrid": "node scripts/hybridSkill.js",
+    "start": "node scripts/index.js",
+    "dev": "node --watch scripts/index.js",
+    "test": "node scripts/test.js"
+  },
+  "dependencies": {
+    "ethers": "^6.11.1",
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "@larksuiteoapi/node-sdk": "^1.30.0"
+  },
+  "keywords": ["skill", "飞书", "web3", "区块链", "套利", "DeFi", "量化"],
+  "author": "",
+  "license": "MIT"
+}

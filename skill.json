@@ -1,0 +1,54 @@
+{
+  "name": "链上量化监控与套利Agent",
+  "version": "1.0.0",
+  "description": "基于飞书IM的链上量化监控与套利助手，实时监控DEX价格差，发现套利机会",
+  "author": "",
+  "icon": "🤖",
+  "category": "金融",
+  "keywords": ["web3", "区块链", "套利", "DeFi", "量化"],
+  
+  "capabilities": [
+    {
+      "name": "钱包查询",
+      "description": "查询钱包余额和资产情况",
+      "commands": ["余额", "balance"]
+    },
+    {
+      "name": "价格监控",
+      "description": "实时查询代币价格",
+      "commands": ["价格", "price"]
+    },
+    {
+      "name": "套利扫描",
+      "description": "扫描DEX套利机会",
+      "commands": ["套利", "arbitrage", "扫描"]
+    },
+    {
+      "name": "告警管理",
+      "description": "查看和管理风险告警",
+      "commands": ["告警", "alert", "警告"]
+    },
+    {
+      "name": "启动监控",
+      "description": "启动自动监控模式",
+      "commands": ["启动", "start", "开始监控"]
+    },
+    {
+      "name": "停止监控",
+      "description": "停止自动监控",
+      "commands": ["停止", "stop", "结束监控"]
+    }
+  ],
+
+  "permissions": [
+    "im:message",
+    "im:message.group_at_msg",
+    "im:message.p2p_msg"
+  ],
+
+  "settings": {
+    "network": "Sepolia测试网",
+    "defaultMonitorInterval": 30,
+    "minProfitThreshold": 0.001
+  }
+}
