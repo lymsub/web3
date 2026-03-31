@@ -8,6 +8,7 @@
 from eth_account import Account
 import json
 from datetime import datetime
+import os
 
 def generate_wallet():
     """生成完整的以太坊钱包"""
@@ -17,11 +18,8 @@ def generate_wallet():
     # 开启助记词功能
     Account.enable_unaudited_hdwallet_features()
     
-    # 生成助记词（12个单词）
-    mnemonic_phrase = Account.create_mnemonic()
-    
-    # 从助记词生成钱包
-    acct = Account.from_mnemonic(mnemonic_phrase)
+    # 创建钱包（会自动生成助记词）
+    acct, mnemonic_phrase = Account.create_with_mnemonic()
     
     wallet_info = {
         "timestamp": datetime.now().isoformat(),
